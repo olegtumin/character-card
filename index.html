@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карточка персонажа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card warrior" id="character-card">
+    <h1 id="character-name">Громила</h1>
+
+    <div class="tabs">
+      <button class="btn" id="tab-stats-btn">Характеристика</button>
+      <button class="btn" id="tab-inv-btn">Инвентарь</button>
+    </div>
+
+    <div id="stats-block">
+      <p>Сила: 15</p>
+      <p>Ловкость: 8</p>
+      <p>Интеллект: 3</p>
+      <p>Опыт: <span id="xp-count">0</span></p>
+    </div>
+
+    <div id="inventory-block" class="hidden">
+      <ul>
+        <li>Меч</li>
+        <li>Щит</li>
+        <li>Зелье</li>
+      </ul>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="quest-complete-btn">Выполнить задание</button>
+      <button class="btn" id="quest-notify-btn">Оповещение квеста</button>
+      
+      <select id="theme-select">
+        <option value="warrior">Воин</option>
+        <option value="mage">Маг</option>
+        <option value="rogue">Разбойник</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="overlay hidden" id="modal-overlay">
+    <div class="modal">
+      <p>🔔 Новый квест: Победи дракона!</p>
+      <button class="modal-ok-btn" id="modal-close-btn">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
